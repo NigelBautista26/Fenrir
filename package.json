@@ -1,0 +1,32 @@
+{
+  "name": "dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "codegen": "playwright codegen",
+    "trace:open": "playwright show-trace",
+    "test:dev:desktop:chrome": "NODE_ENV=dev DEVICE=chrome playwright test",
+    "test:dev:desktop:firefox": "NODE_ENV=dev DEVICE=firefox playwright test",
+    "test:dev:desktop:safari": "NODE_ENV=dev DEVICE=safari playwright test",
+    "test:dev:mobile:chrome": "NODE_ENV=dev DEVICE=mobile-chrome playwright test",
+    "test:dev:mobile:firefox": "NODE_ENV=dev DEVICE=mobile-firefox playwright test",
+    "test:dev:mobile:safari": "NODE_ENV=dev DEVICE=mobile-safari playwright test",
+    "test:local:desktop:chrome": "NODE_ENV=local DEVICE=chrome playwright test",
+    "test:local:desktop:firefox": "NODE_ENV=local DEVICE=firefox playwright test",
+    "test:local:desktop:safari": "NODE_ENV=local DEVICE=safari playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.1",
+    "playwright": "^1.56.1",
+    "typescript": "^5.9.3"
+  }
+}

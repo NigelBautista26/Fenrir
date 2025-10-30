@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "baseUrl": ".",
+    "paths": {
+      "@playwrightConfig/*": ["../playwright.config.ts"],
+      "@utils/*": ["utils/*"],
+      "@factories/*": ["factories/*"],
+      "@pages/*": ["pages/*"]
+    }
+  }
+}
